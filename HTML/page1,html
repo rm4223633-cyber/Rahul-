@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>page 1</title>
+        <body>
+<h1>My Images</h1>
+<table border="1" Cellpadding="10" Cellspacing="5">
+
+<tr>
+<td><img src="img 1.jpg.avif" width="200"></td>
+
+
+</tr>
+<tr>
+
+<td><img src="img1.jpg.avif" width="200"></td>
+
+
+</tr>
+
+
+
+</table>
+
+        </body>
+
+
+
+</html>
